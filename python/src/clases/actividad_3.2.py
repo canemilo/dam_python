@@ -40,17 +40,16 @@ class Jarra:
 
 # Ejemplo de uso
 if __name__ == "__main__":
-    jarra_a = Jarra(5, 8)  # Se ajusta automáticamente a 5/5
-    jarra_b = Jarra(7)     # Empieza en 0/7
-
-    print(f"Inicio -> A: {jarra_a}, B: {jarra_b}")
+    jarra_a = Jarra(5, 8)  
+    jarra_b = Jarra(7)     
+    print(f"Inicio --> A: {jarra_a}, B: {jarra_b}")
 
     jarra_b.llenar_desde(jarra_a)
-    print(f"Tras pasar de A a B -> A: {jarra_a}, B: {jarra_b}")
+    print(f"Tras pasar de A a B --> A: {jarra_a}, B: {jarra_b}")
 
     jarra_b.servir(2)
-    print(f"Tras servir 2 de B -> B: {jarra_b}")
+    print(f"Tras servir 2 de B --> B: {jarra_b}")
 
     jarra_a.llenar()
     jarra_b.llenar_desde(jarra_a)
-    print(f"Tras llenar A y pasar a B -> A: {jarra_a}, B: {jarra_b}")
+    print(f"Tras llenar A y pasar a B --> A: {jarra_a}, B: {jarra_b}")

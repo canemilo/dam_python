@@ -28,5 +28,4 @@ class Segmento:
         return f"Segmento[{self.puntoA},{self.puntoB}]"
 
     def longitud(self):
-             
-
+            

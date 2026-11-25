@@ -21,7 +21,3 @@ print(comprobarLetraDNI("24843238X"))
 
 
 def convertirTemperatura(n:float,s1:String,s2:String)-> float:
-    resultado = 0.0
-    opcionesLetras = ["C","K","F"]
-
-    return resultado

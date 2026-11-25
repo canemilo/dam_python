@@ -34,7 +34,7 @@ def cambiar_divisa(cantidad,origen,destino):
     if origen == destino:
           if origen in ("euro","dolar","yen"):
               return round(cantidad,3)
-          raise ValueError(f"Divisa no valida : '{origen}'")
+          raise ValueError(f"Divisa ''{origen}'' cambiada al mismo tipo : ''{destino}''")
       
     # 2. comprobar si la pareja origen-destino existe
     if (origen,destino) not in tasas:
