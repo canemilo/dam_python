@@ -36,5 +36,7 @@ def comprobar_estado(nombre:str):
     
     
     
-    
-print(comprobar_estado("oso pardo"))
+try:
+    print(comprobar_estado("oso "))
+except ValueError as e:
+    print("ERROR" , e)

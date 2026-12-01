@@ -11,15 +11,19 @@ class Punto:
     def __str__(self):
         return f"Punto ({self.cordenadaX} , {self.cordenadaY})"
 
-    def __eq__(self, otro):
-        if not isinstance(otro, Punto):
-            return False
-        return self.coordenadaX == otro.coordenadaX and self.coordenadaY == otro.coordenadaY
+    def __eq__(self,otroPunto : Punto):
+        son_iguales = False
+        if self.cordenadaX == otroPunto.cordenadaX and self.cordenadaY == otroPunto.cordenadaY:
+            son_iguales = True
 
+        return son_iguales
+
+
+    
 
 
 class Segmento:
-    def __init__(self,puntoA:Punto = (0,0),puntoB:Punto = (1,1)):
+    def __init__(self,puntoA:Punto = (0,0),puntoB:Punto = (1.1)):
 
         self.puntoA = puntoA
         self.puntoB = puntoB
@@ -27,5 +31,16 @@ class Segmento:
     def __str__(self):
         return f"Segmento[{self.puntoA},{self.puntoB}]"
 
-    def longitud(self):
-            
+
+
+
+punto1 = Punto()
+punto2 = Punto(2,5)
+
+
+print(punto1)
+print(punto2)
+
+segmento1 = Segmento(punto1,punto2)
+print(segmento1)
+

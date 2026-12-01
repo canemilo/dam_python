@@ -46,7 +46,7 @@ def cambiar_divisa(cantidad,origen,destino):
 
 ### PRUEBAS
 
-print(cambiar_divisa(100,"euro","dolar"))
+print(f"euros",cambiar_divisa(100,"euro","euro"))
 print(cambiar_divisa(50,"yen","dolar"))
 print(cambiar_divisa(200,"dolar","euro"))
 

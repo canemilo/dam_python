@@ -42,6 +42,11 @@ def evaluar_servidor(nombre):
     else:
         return "Sobrecargado"
 
+
+print("----------------")
+print(evaluar_servidor("dbPrincipal"))
+
+
 try:
     print(evaluar_servidor("Auth-Server"))
 except ValueError as e1:
