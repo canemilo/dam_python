@@ -28,7 +28,8 @@ class Empleado(Pagable):
     def __eq__(self, otro):
         if not isinstance(otro, Empleado):
             return False
-        return self.dni == otro.dni
+        else:
+            return True
 
 
 class Desarrollador(Empleado):

@@ -1,0 +1,60 @@
+from abc import ABC, abstractmethod
+
+
+class PagoElectronico(ABC):
+    @abstractmethod
+    def pagar(self, cantidad: float):
+        pass
+
+    @abstractmethod
+    def recibir_ingreso(self, cantidad: float):
+        pass
+
+
+class Tarjeta(PagoElectronico):
+    def __init__(self, titular: str, saldo: float = 0):
+        self.titular = titular
+        self.saldo = saldo
+
+    def pagar(self, cantidad: float):
+        if cantidad <= 0:
+            raise ValueError("La cantidad a pagar debe ser mayor que 0")
+        if cantidad <= self.saldo:
+            self.saldo -= cantidad
+        else:
+            raise ValueError(f"Saldo insuficiente: {self.saldo}")
+
+    def recibir_ingreso(self, cantidad: float):
+        if cantidad <= 0:
+            raise ValueError("El ingreso debe ser mayor que 0")
+        self.saldo += cantidad
+
+    def __str__(self):
+        return f"Titular: {self.titular} | Saldo: {self.saldo}"
+
+
+class TarjetaCredito(Tarjeta):
+    def __init__(self, titular: str, limite_credito: float, saldo: float = 0):
+        super().__init__(titular, saldo)
+        self.deuda_acumulada = 0
+        self.limite_credito = limite_credito
+
+    def posponer_pago(self, cantidad: float):
+        if cantidad <= 0:
+            raise ValueError("La cantidad a posponer debe ser mayor que 0")
+        if self.deuda_acumulada + cantidad <= self.limite_credito:
+            self.deuda_acumulada += cantidad
+        else:
+            raise ValueError("Límite de crédito superado, no es posible posponer el pago")
+
+    def pagar_deudas(self):
+        if self.saldo >= self.deuda_acumulada:
+            self.saldo -= self.deuda_acumulada
+            self.deuda_acumulada = 0
+        else:
+            raise ValueError(
+                f"No es posible pagar las deudas, saldo insuficiente | Saldo: {self.saldo} | Deuda: {self.deuda_acumulada}"
+            )
+
+    def __str__(self):
+        return f"{super().__str__()} | Deuda Acumulada: {self.deuda_acumulada} | Límite Crédito: {self.limite_credito}"
