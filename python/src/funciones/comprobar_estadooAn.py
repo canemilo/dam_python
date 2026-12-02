@@ -36,7 +36,30 @@ def comprobar_estado(nombre:str):
     
     
     
+<<<<<<< HEAD
 try:
     print(comprobar_estado("oso "))
 except ValueError as e:
     print("ERROR" , e)
+=======
+    
+print(comprobar_estado("oso pardo"))
+
+def comprobar_estado_2(nombre:str):
+    for tipo2,especie2,ejemplares2 in animales:
+        if nombre.lower() == tipo2.lower():
+            if ejemplares2 == 0:
+                return "EXTINTO"
+            elif ejemplares2 <= 500:
+                return "En peligro extincion"
+            elif ejemplares2 <=2000:
+                return "en peligro"
+            else:
+                return "AMENAZADO"
+            
+    raise ValueError(f"Especie no valida '{nombre}'")
+
+
+
+print(comprobar_estado_2("oso "))
+>>>>>>> b343b205300f3b9158636a38238bc27aeb07cd59
