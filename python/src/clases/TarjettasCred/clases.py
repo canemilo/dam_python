@@ -34,9 +34,9 @@ class Tarjeta(PagoElectronico):
 
 
 class TarjetaCredito(Tarjeta):
-    def __init__(self, titular: str, limite_credito: float, saldo: float = 0):
+    def __init__(self, titular: str, limite_credito: float,deuda_acumulada = 0, saldo: float = 0):
         super().__init__(titular, saldo)
-        self.deuda_acumulada = 0
+        self.deuda_acumulada = deuda_acumulada
         self.limite_credito = limite_credito
 
     def posponer_pago(self, cantidad: float):
