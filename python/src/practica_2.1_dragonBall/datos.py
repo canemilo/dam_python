@@ -9,10 +9,10 @@ personajes = [
      "raza":"Saiyan",
      "nivel_pelea":2000000000,
      "tecnicas":["Galick ho","Final Flash","HameHame Ha"],
-     "atributos":{"fuerza":100,"defensa":100,"velocidad":100}},
+     "atributos":{"fuerza":95,"defensa":95,"velocidad":97}},
     
     {"nombre":"Kilin",
-     "raza":"Saiyan",
+     "raza":"Humano",
      "nivel_pelea":900000,
      "tecnicas":["Cabezazo","Patada voladora","Big Bang Attack"],
      "atributos":{"fuerza":50,"defensa":40,"velocidad":60}},
