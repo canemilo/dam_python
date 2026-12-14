@@ -100,3 +100,7 @@ class AgendaClinica():
                 print(f"Consulta {codigo} cancelada.")
                 return
         raise ValueError(f"No existe ninguna consulta con código {codigo}")
+
+    
+
+
