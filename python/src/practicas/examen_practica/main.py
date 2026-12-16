@@ -1,4 +1,4 @@
-from dragon_ball2 import ej1,ej2,ej3,ej4,ej5,ej6
+from dam_python.python.src.practicas.examen_practica.dragon_ball2 import ej1,ej2,ej3,ej4,ej5,ej6
 if __name__ == '__main__':
     #ejercicio1()
     ej1()

@@ -111,6 +111,8 @@ def ejercicio2():
         
         
     ]
+
+# lista tupla
 def ejercicio3():
     return[
         (titan["nombre"],titan["afiliacion"])
@@ -133,7 +135,7 @@ def ejercicio5():
         if titan["estatura_m"] > 1.70
 
     ]
-
+# lista aplanada
 def ejercicio6():
     return [
         habilidad
@@ -150,7 +152,7 @@ def ejercicio7():
         if (titan["registro_combate"]["titanes_solo"] + titan["registro_combate"]["titanes_equipo"]) >= 5
     ]
 
-
+# diccionario
 def ejercicio8():
     return[
         {

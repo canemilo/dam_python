@@ -1,4 +1,4 @@
-from datos import series
+from dam_python.python.src.practicas.practica_listas.datos import series
 
 def eje1():
     listas = [

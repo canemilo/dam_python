@@ -1,4 +1,4 @@
-from ejercicios import eje1,eje2,eje3,eje4,eje5,eje6,eje7,eje9
+from dam_python.python.src.practicas.practica_listas.ejercicios import eje1,eje2,eje3,eje4,eje5,eje6,eje7,eje9
 
 if __name__ == '__main__':
     

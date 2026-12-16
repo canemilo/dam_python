@@ -1,4 +1,4 @@
-from datos import personajes
+from dam_python.python.src.practicas.examen_practica.datos import personajes
 
 
 def ejercicio1():
