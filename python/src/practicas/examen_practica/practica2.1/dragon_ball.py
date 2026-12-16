@@ -37,7 +37,6 @@ def ejercicio3():
             
             
 def ejercicio4():
-    sumaPuntos = 10
     
     for personaje in personajes:
         for tecnica in personaje["tecnicas"]:

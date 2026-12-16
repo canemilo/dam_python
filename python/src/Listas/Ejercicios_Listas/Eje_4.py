@@ -1,4 +1,4 @@
-from Eje_1 import pokemons
+from dam_python.python.src.Listas.Ejercicios_Listas.Eje_1 import pokemons
 
 es_agua = False
 

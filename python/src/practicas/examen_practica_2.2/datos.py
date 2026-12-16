@@ -16,8 +16,8 @@ titanes = [
         "nombre": "Reiner Braun",
         "edad": 21,
         "estatura_m": 1.88,
-        "afiliacion": "Guerreros de Marley",
-        "habilidades": ["Blindaje corporal", "Embestida", "Transferencia de conciencia"],
+        "afiliacion": "Cuerpo de Exploracion",
+        "habilidades": ["Supervivencia","Sigilo","Blindaje corporal", "Embestida", "Transferencia de conciencia"],
         "vivo": True,
         "registro_combate": {
             "misiones_completadas": 42,

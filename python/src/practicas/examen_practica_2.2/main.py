@@ -1,5 +1,5 @@
-from titanes import ejercicio1,ejercicio2,ejercicio3,ejercicio4,ejercicio5,ejercicio6,ejercicio7,ejercicio8,ejercicio9,ejercicio10
-
+# from titanes import ejercicio1,ejercicio2,ejercicio3,ejercicio4,ejercicio5,ejercicio6,ejercicio7,ejercicio8,ejercicio9,ejercicio10
+from titanes import ejercicio1,ejercicio2,ejercicio3,ejercicio4, ejercicio5, ejercicio6, ejercicio7, ejercicio8, ejercicio9
 print("Ejercicio 1")
 
 print(ejercicio1())
@@ -36,6 +36,6 @@ print("-----------------------")
 print("Ejercicio 9") 
 print(ejercicio9())
 
-print("-----------------------")
-print("Ejercicio 10") 
-print(ejercicio10())
+# print("-----------------------")
+# print("Ejercicio 10") 
+# print(ejercicio10())

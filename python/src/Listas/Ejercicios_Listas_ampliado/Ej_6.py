@@ -1,4 +1,4 @@
-from anexo import series
+from dam_python.python.src.Listas.Ejercicios_Listas_ampliado.anexo import series
 
 #6. Muestra una lista de cadenas con el formato “La serie {titulo} tiene {n} reseñas”, para
 #todas las series.

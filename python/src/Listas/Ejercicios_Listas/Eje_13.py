@@ -1,4 +1,4 @@
-from Eje_8 import personajes_frieren
+from dam_python.python.src.Listas.Ejercicios_Listas.Eje_8 import personajes_frieren
 
 
 print('Añádele a todos los elfos la afiliación “Elfos Supervivientes del Examen de Python')

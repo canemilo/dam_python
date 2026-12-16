@@ -1,4 +1,4 @@
-from Eje_1 import pokemons
+from dam_python.python.src.Listas.Ejercicios_Listas.Eje_1 import pokemons
 
 print('Eliminar todos los POKEMON de tipo = normal de la lista')
 for pokemon in pokemons:
