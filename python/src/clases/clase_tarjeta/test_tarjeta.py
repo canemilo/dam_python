@@ -132,6 +132,8 @@ def test_constructor_tarjeta_credito_limite():
 
 def test_constructor_tarjeta_credito_defecto():
     tarjeta = TarjetaCredito("Dani", 1000)           # solo los obligatorios
+    assert tarjeta.titular == "Dani"
+    assert tarjeta.limite_credito == 1000
     assert tarjeta.saldo == 0.0
     assert tarjeta.deuda_acumulada == 0
 

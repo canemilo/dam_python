@@ -26,6 +26,15 @@ class Tarjeta:
             raise ValueError("Cantidad debe ser superior a 0")
         self.saldo += cantidad
 
+    def __eq__(self, otra):
+        if not isinstance(otra, Tarjeta):
+            return NotImplemented
+        return self.titular == otra.titular and self.saldo == otra.saldo
+
+    def __gt__(self, otra):
+        if not isinstance(otra, Tarjeta):
+            return NotImplemented
+        return self.saldo > otra.saldo
 
 class TarjetaCredito(Tarjeta):
     def __init__(self, titular: str, limite_credito: int,
@@ -58,3 +67,11 @@ class TarjetaCredito(Tarjeta):
             raise ValueError("No tienes saldo suficiente para pagar las deudas")
         self.saldo -= self.deuda_acumulada
         self.deuda_acumulada = 0
+    
+    # Redefine desde el padre con super()
+    def __eq__(self, otra):
+        if not isinstance(otra, TarjetaCredito):
+            return NotImplemented
+        return (super().__eq__(otra)                          # titular y saldo (de Tarjeta)
+                and self.deuda_acumulada == otra.deuda_acumulada
+                and self.limite_credito == otra.limite_credito)
