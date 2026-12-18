@@ -37,3 +37,18 @@ def test_pagar(saldo_inicial,cantidad,excepcion,mensaje):
     with pytest.raises(excepcion,match=mensaje):
         cuenta.pagar(cantidad)
     assert cuenta.saldo == saldo_inicial   
+
+
+## test para recibir_ingresos##~
+
+@pytest.mark.parametrize("saldo_inicial,cantidad,mensaje,excepcion",[
+    (1000.0,0,ValueError,"El ingreso debe ser mayor que 0")
+
+
+
+])
+def test_recibir_ingresos(saldo_inicial,cantidad,excepcion,mensaje):
+    cuenta = Tarjeta("Dani",saldo_inicial)
+    with pytest.raises(excepcion,match=mensaje):
+        cuenta.recibir_ingreso(cantidad)
+    assert cuenta.saldo == saldo_inicial

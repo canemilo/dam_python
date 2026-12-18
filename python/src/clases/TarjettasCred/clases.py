@@ -26,10 +26,9 @@ class Tarjeta(PagoElectronico):
     def pagar(self, cantidad: float):
         if cantidad <= 0:
             raise ValueError("La cantidad a pagar debe ser mayor que 0")
-        if cantidad <= self.saldo:
-            self.saldo -= cantidad
-        else:
-            raise ValueError(f"Saldo insuficiente: {self.saldo}")
+        if cantidad > self.saldo:
+            raise ValueError("La cantidad a pagar es menor que saldo")
+        
 
     def recibir_ingreso(self, cantidad: float):
         if cantidad <= 0:
